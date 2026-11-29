@@ -113,10 +113,7 @@ Used DAX to:
 
 ## 🔮 Future Improvements
 
-- Add absenteeism prediction model
 - Department-wise performance breakdown
-- Live database integration for automated refresh
-- Workforce capacity forecasting
 
 ---
 
